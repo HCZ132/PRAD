@@ -1,0 +1,22 @@
+Package: PRAD
+Type: Package
+Title: Tumor Purity Estimation Using iDMC-Based Methylation Analysis
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Chenzhan", "Huang",
+      email = "huangchenzhan132@126.com",
+      role = c("aut", "cre")
+    )
+  )
+Description: Provides functions for estimating tumor purity from DNA methylation 
+    data using intergenic Differentially Methylated CpGs (iDMCs). The package 
+    implements a method that identifies iDMCs between tumor and normal samples, 
+    then estimates tumor purity by analyzing the bimodal distribution of adjusted 
+    methylation beta values. This approach is particularly useful for cancer 
+    epigenomics research where accurate tumor purity estimation is critical for 
+    downstream analyses.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Config/roxygen2/version: 8.0.0
